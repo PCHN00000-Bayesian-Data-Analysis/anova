@@ -1,2 +1,1 @@
-# anova
-Bayesian ANOVA Models
+# Bayesian ANOVA Models
